@@ -25,17 +25,17 @@ const Register = () => {
         e.preventDefault();
         setError('');
         setSuccess('');
-
         try {
             const response = await axios.post('http://localhost:3000/user/signup', formData);
-            setSuccess('Registration successful! Redirecting to login...');
+            setSuccess('Registration successful! 🎉 Welcome to our community. Redirecting you to login...');
             // Store user ID in localStorage
             localStorage.setItem('userId', response.data._id);
             setTimeout(() => {
                 navigate('/login');
-            }, 2000);
+            }, 3000); // Increased timeout to 3 seconds for better message visibility
         } catch (err) {
-            setError(err.response?.data?.message || 'Registration failed. Please try again.');
+            const errorMessage = err.response?.data?.message || 'Registration failed. Please try again.';
+            setError(`${errorMessage} 😕 Please check your information and try again.`);
         }
     };
 
@@ -125,15 +125,25 @@ const Register = () => {
                         </div>
                     </div>
 
+                    jsx
                     {error && (
-                        <div className="bg-red-100 border border-red-400 text-red-700 px-4 py-3 rounded-lg">
-                            <div className="text-sm">{error}</div>
+                        <div className="mb-6 bg-red-100 border-l-4 border-red-500 text-red-700 p-4 rounded-lg animate-fade-in">
+                            <div className="flex items-center">
+                                <svg className="w-6 h-6 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                                </svg>
+                                <span className="font-medium">{error}</span>
+                            </div>
                         </div>
                     )}
-
                     {success && (
-                        <div className="bg-green-100 border border-green-400 text-green-700 px-4 py-3 rounded-lg">
-                            <div className="text-sm">{success}</div>
+                        <div className="mb-6 bg-green-100 border-l-4 border-green-500 text-green-700 p-4 rounded-lg animate-fade-in">
+                            <div className="flex items-center">
+                                <svg className="w-6 h-6 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M5 13l4 4L19 7" />
+                                </svg>
+                                <span className="font-medium">{success}</span>
+                            </div>
                         </div>
                     )}
 

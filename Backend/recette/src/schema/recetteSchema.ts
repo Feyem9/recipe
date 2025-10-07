@@ -31,6 +31,29 @@ export class Recette extends Document {
 
     @Prop({ required: true })
     createdBy: string;
+
+    @Prop()
+    difficulty?: string;
+
+    @Prop()
+    servings?: number;
+
+    @Prop({ type: Object })
+    nutrition?: {
+        calories?: number;
+        protein?: number;
+        carbs?: number;
+        fat?: number;
+    };
+
+    @Prop({ type: [String] })
+    dietaryTags?: string[];
+
+    @Prop()
+    cuisine?: string;
+
+    @Prop({ type: [String] })
+    allergens?: string[];
 }
 
 export const RecetteSchema = SchemaFactory.createForClass(Recette);

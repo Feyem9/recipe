@@ -37,4 +37,31 @@ export class RecetteDto {
 
     @IsOptional()
     readonly createdAt?: Date;
+
+    @IsOptional()
+    @IsString()
+    readonly difficulty?: string;
+
+    @IsOptional()
+    readonly servings?: number;
+
+    @IsOptional()
+    readonly nutrition?: {
+        calories?: number;
+        protein?: number;
+        carbs?: number;
+        fat?: number;
+    };
+
+    @IsOptional()
+    @IsArray()
+    readonly dietaryTags?: string[];
+
+    @IsOptional()
+    @IsString()
+    readonly cuisine?: string;
+
+    @IsOptional()
+    @IsArray()
+    readonly allergens?: string[];
 }
