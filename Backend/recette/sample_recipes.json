@@ -1,0 +1,1314 @@
+[
+  {
+    "name": "Chocolate Chip Cookies",
+    "description": "Classic homemade chocolate chip cookies that are soft and chewy.",
+    "tempsPreparation": 15,
+    "tempsCuisson": 12,
+    "categorieId": "Desserts",
+    "ingredients": [
+      "2 1/4 cups all-purpose flour",
+      "1 tsp baking soda",
+      "1 tsp salt",
+      "1 cup butter, softened",
+      "3/4 cup granulated sugar",
+      "3/4 cup brown sugar",
+      "2 large eggs",
+      "2 tsp vanilla extract",
+      "2 cups chocolate chips"
+    ],
+    "etapes": [
+      "Preheat oven to 375°F (190°C).",
+      "In a bowl, whisk together flour, baking soda, and salt.",
+      "In another bowl, cream butter and sugars until light and fluffy.",
+      "Beat in eggs and vanilla.",
+      "Gradually add dry ingredients to wet ingredients.",
+      "Stir in chocolate chips.",
+      "Drop spoonfuls onto baking sheet.",
+      "Bake for 9-11 minutes until golden brown."
+    ],
+    "image": "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=400",
+    "createdBy": "user123"
+  },
+  {
+    "name": "Spaghetti Carbonara",
+    "description": "Traditional Italian pasta dish with eggs, cheese, and pancetta.",
+    "tempsPreparation": 10,
+    "tempsCuisson": 15,
+    "categorieId": "Main Courses",
+    "ingredients": [
+      "400g spaghetti",
+      "200g pancetta or bacon",
+      "2 large eggs",
+      "100g grated Pecorino Romano",
+      "Black pepper",
+      "Salt"
+    ],
+    "etapes": [
+      "Cook spaghetti in salted boiling water until al dente.",
+      "Fry pancetta until crispy.",
+      "Whisk eggs with cheese and pepper.",
+      "Drain pasta, reserving some water.",
+      "Mix pasta with pancetta.",
+      "Remove from heat and quickly stir in egg mixture.",
+      "Add pasta water if needed for creaminess.",
+      "Serve immediately."
+    ],
+    "image": "https://images.unsplash.com/photo-1551892376-2c0c5f4c8f0d?w=400",
+    "createdBy": "user123"
+  },
+  {
+    "name": "Caesar Salad",
+    "description": "Crisp romaine lettuce with Caesar dressing and croutons.",
+    "tempsPreparation": 15,
+    "tempsCuisson": 0,
+    "categorieId": "Salads",
+    "ingredients": [
+      "1 head romaine lettuce",
+      "1 cup croutons",
+      "1/2 cup grated Parmesan",
+      "Caesar dressing",
+      "Anchovy fillets (optional)"
+    ],
+    "etapes": [
+      "Wash and chop romaine lettuce.",
+      "Toss lettuce with dressing.",
+      "Add croutons and Parmesan.",
+      "Top with anchovies if desired.",
+      "Serve chilled."
+    ],
+    "image": "https://images.unsplash.com/caesar-salad?w=400",
+    "createdBy": "user456"
+  },
+  {
+    "name": "Chicken Stir-Fry",
+    "description": "Quick and healthy chicken stir-fry with vegetables.",
+    "tempsPreparation": 15,
+    "tempsCuisson": 10,
+    "categorieId": "Main Courses",
+    "ingredients": [
+      "500g chicken breast, sliced",
+      "2 cups mixed vegetables (broccoli, bell peppers, carrots)",
+      "2 tbsp soy sauce",
+      "1 tbsp sesame oil",
+      "2 cloves garlic, minced",
+      "1 tsp ginger, grated",
+      "Cooked rice for serving"
+    ],
+    "etapes": [
+      "Heat oil in a wok or large pan.",
+      "Add garlic and ginger, stir for 30 seconds.",
+      "Add chicken and cook until browned.",
+      "Add vegetables and stir-fry for 5 minutes.",
+      "Add soy sauce and cook for another 2 minutes.",
+      "Serve over rice."
+    ],
+    "image": "https://images.unsplash.com/chicken-stir-fry?w=400",
+    "createdBy": "user456"
+  },
+  {
+    "name": "Vanilla Cupcakes",
+    "description": "Light and fluffy vanilla cupcakes topped with buttercream.",
+    "tempsPreparation": 20,
+    "tempsCuisson": 18,
+    "categorieId": "Desserts",
+    "ingredients": [
+      "1 1/2 cups all-purpose flour",
+      "1 1/2 tsp baking powder",
+      "1/2 tsp salt",
+      "1/2 cup butter, softened",
+      "3/4 cup sugar",
+      "2 eggs",
+      "1 tsp vanilla extract",
+      "1/2 cup milk",
+      "Buttercream frosting"
+    ],
+    "etapes": [
+      "Preheat oven to 350°F (175°C).",
+      "Mix dry ingredients.",
+      "Cream butter and sugar, add eggs and vanilla.",
+      "Alternate adding dry ingredients and milk.",
+      "Fill cupcake liners and bake for 15-18 minutes.",
+      "Cool and frost with buttercream."
+    ],
+    "image": "https://images.unsplash.com/vanilla-cupcakes?w=400",
+    "createdBy": "user789"
+  },
+  {
+    "name": "Tomato Soup",
+    "description": "Creamy tomato soup perfect for cold days.",
+    "tempsPreparation": 10,
+    "tempsCuisson": 25,
+    "categorieId": "Soups",
+    "ingredients": [
+      "6 large tomatoes",
+      "1 onion, chopped",
+      "2 cloves garlic",
+      "4 cups vegetable broth",
+      "1/2 cup heavy cream",
+      "Salt and pepper",
+      "Basil for garnish"
+    ],
+    "etapes": [
+      "Sauté onion and garlic in a pot.",
+      "Add chopped tomatoes and broth.",
+      "Simmer for 20 minutes.",
+      "Blend until smooth.",
+      "Stir in cream and season.",
+      "Garnish with basil."
+    ],
+    "image": "https://images.unsplash.com/tomato-soup?w=400",
+    "createdBy": "user789"
+  },
+  {
+    "name": "Greek Salad",
+    "description": "Fresh Mediterranean salad with feta and olives.",
+    "tempsPreparation": 15,
+    "tempsCuisson": 0,
+    "categorieId": "Salads",
+    "ingredients": [
+      "2 cucumbers, sliced",
+      "4 tomatoes, chopped",
+      "1 red onion, sliced",
+      "200g feta cheese",
+      "1/2 cup olives",
+      "Olive oil",
+      "Oregano"
+    ],
+    "etapes": [
+      "Combine cucumbers, tomatoes, and onion.",
+      "Add crumbled feta and olives.",
+      "Drizzle with olive oil.",
+      "Sprinkle oregano.",
+      "Toss and serve."
+    ],
+    "image": "https://images.unsplash.com/greek-salad?w=400",
+    "createdBy": "user123"
+  },
+  {
+    "name": "Beef Tacos",
+    "description": "Spicy beef tacos with fresh toppings.",
+    "tempsPreparation": 15,
+    "tempsCuisson": 10,
+    "categorieId": "Main Courses",
+    "ingredients": [
+      "500g ground beef",
+      "1 packet taco seasoning",
+      "8 taco shells",
+      "Shredded lettuce",
+      "Diced tomatoes",
+      "Shredded cheese",
+      "Sour cream"
+    ],
+    "etapes": [
+      "Brown ground beef in a pan.",
+      "Add taco seasoning and water, simmer.",
+      "Warm taco shells.",
+      "Fill shells with beef and toppings.",
+      "Serve immediately."
+    ],
+    "image": "https://images.unsplash.com/beef-tacos?w=400",
+    "createdBy": "user456"
+  },
+  {
+    "name": "Blueberry Muffins",
+    "description": "Moist muffins bursting with fresh blueberries.",
+    "tempsPreparation": 15,
+    "tempsCuisson": 20,
+    "categorieId": "Desserts",
+    "ingredients": [
+      "2 cups flour",
+      "1/2 cup sugar",
+      "2 tsp baking powder",
+      "1/2 tsp salt",
+      "1 cup milk",
+      "1/3 cup oil",
+      "1 egg",
+      "1 cup blueberries"
+    ],
+    "etapes": [
+      "Preheat oven to 400°F (200°C).",
+      "Mix dry ingredients.",
+      "Mix wet ingredients separately.",
+      "Combine and fold in blueberries.",
+      "Fill muffin cups.",
+      "Bake for 18-20 minutes."
+    ],
+    "image": "https://images.unsplash.com/blueberry-muffins?w=400",
+    "createdBy": "user789"
+  },
+  {
+    "name": "Chicken Noodle Soup",
+    "description": "Comforting soup with chicken, noodles, and vegetables.",
+    "tempsPreparation": 15,
+    "tempsCuisson": 30,
+    "categorieId": "Soups",
+    "ingredients": [
+      "1 lb chicken breast",
+      "8 cups chicken broth",
+      "2 carrots, sliced",
+      "2 celery stalks, sliced",
+      "1 onion, chopped",
+      "2 cups egg noodles",
+      "Salt and pepper"
+    ],
+    "etapes": [
+      "Cook chicken in broth until done.",
+      "Remove chicken, shred, and return to pot.",
+      "Add vegetables and simmer.",
+      "Add noodles and cook until tender.",
+      "Season to taste."
+    ],
+    "image": "https://images.unsplash.com/chicken-noodle-soup?w=400",
+    "createdBy": "user123"
+  },
+  {
+    "name": "Caprese Salad",
+    "description": "Simple Italian salad with tomatoes, mozzarella, and basil.",
+    "tempsPreparation": 10,
+    "tempsCuisson": 0,
+    "categorieId": "Salads",
+    "ingredients": [
+      "4 tomatoes, sliced",
+      "200g fresh mozzarella",
+      "Fresh basil leaves",
+      "Olive oil",
+      "Balsamic vinegar",
+      "Salt"
+    ],
+    "etapes": [
+      "Arrange tomato and mozzarella slices alternately.",
+      "Top with basil leaves.",
+      "Drizzle with oil and vinegar.",
+      "Sprinkle salt.",
+      "Serve at room temperature."
+    ],
+    "image": "https://images.unsplash.com/caprese-salad?w=400",
+    "createdBy": "user456"
+  },
+  {
+    "name": "Pork Chops with Apples",
+    "description": "Juicy pork chops served with sautéed apples.",
+    "tempsPreparation": 10,
+    "tempsCuisson": 20,
+    "categorieId": "Main Courses",
+    "ingredients": [
+      "4 pork chops",
+      "2 apples, sliced",
+      "1 onion, sliced",
+      "2 tbsp butter",
+      "Salt and pepper",
+      "Thyme"
+    ],
+    "etapes": [
+      "Season pork chops.",
+      "Sear in butter until browned.",
+      "Remove and keep warm.",
+      "Sauté apples and onion in same pan.",
+      "Serve pork with apples."
+    ],
+    "image": "https://images.unsplash.com/pork-chops-apples?w=400",
+    "createdBy": "user789"
+  },
+  {
+    "name": "Chocolate Brownies",
+    "description": "Fudgy chocolate brownies that are irresistible.",
+    "tempsPreparation": 15,
+    "tempsCuisson": 25,
+    "categorieId": "Desserts",
+    "ingredients": [
+      "1 cup butter",
+      "2 cups sugar",
+      "4 eggs",
+      "1 tsp vanilla",
+      "1 cup flour",
+      "1/2 cup cocoa powder",
+      "1/2 tsp salt",
+      "1 cup chocolate chips"
+    ],
+    "etapes": [
+      "Melt butter and mix with sugar.",
+      "Add eggs and vanilla.",
+      "Stir in dry ingredients.",
+      "Fold in chocolate chips.",
+      "Bake at 350°F for 20-25 minutes.",
+      "Cool before cutting."
+    ],
+    "image": "https://images.unsplash.com/chocolate-brownies?w=400",
+    "createdBy": "user123"
+  },
+  {
+    "name": "Minestrone Soup",
+    "description": "Hearty Italian vegetable soup with beans and pasta.",
+    "tempsPreparation": 20,
+    "tempsCuisson": 40,
+    "categorieId": "Soups",
+    "ingredients": [
+      "2 tbsp olive oil",
+      "1 onion, chopped",
+      "2 carrots, chopped",
+      "2 celery stalks, chopped",
+      "4 cups vegetable broth",
+      "1 can kidney beans",
+      "1 cup pasta",
+      "2 tomatoes, chopped",
+      "Spinach"
+    ],
+    "etapes": [
+      "Sauté vegetables in oil.",
+      "Add broth and tomatoes, simmer.",
+      "Add beans and pasta, cook until tender.",
+      "Stir in spinach.",
+      "Serve with bread."
+    ],
+    "image": "https://images.unsplash.com/minestrone-soup?w=400",
+    "createdBy": "user456"
+  },
+  {
+    "name": "Quinoa Salad",
+    "description": "Nutritious salad with quinoa, vegetables, and lemon dressing.",
+    "tempsPreparation": 15,
+    "tempsCuisson": 15,
+    "categorieId": "Salads",
+    "ingredients": [
+      "1 cup quinoa",
+      "2 cucumbers, diced",
+      "2 tomatoes, diced",
+      "1 red onion, chopped",
+      "Feta cheese",
+      "Lemon juice",
+      "Olive oil",
+      "Herbs"
+    ],
+    "etapes": [
+      "Cook quinoa according to package.",
+      "Mix with chopped vegetables.",
+      "Add crumbled feta.",
+      "Dress with lemon and oil.",
+      "Chill before serving."
+    ],
+    "image": "https://images.unsplash.com/quinoa-salad?w=400",
+    "createdBy": "user789"
+  },
+  {
+    "name": "Salmon Teriyaki",
+    "description": "Grilled salmon with homemade teriyaki sauce.",
+    "tempsPreparation": 10,
+    "tempsCuisson": 10,
+    "categorieId": "Main Courses",
+    "ingredients": [
+      "4 salmon fillets",
+      "1/4 cup soy sauce",
+      "2 tbsp honey",
+      "1 tbsp rice vinegar",
+      "1 tsp ginger",
+      "Sesame seeds"
+    ],
+    "etapes": [
+      "Mix sauce ingredients.",
+      "Marinate salmon for 30 minutes.",
+      "Grill or bake salmon.",
+      "Brush with sauce while cooking.",
+      "Sprinkle sesame seeds."
+    ],
+    "image": "https://images.unsplash.com/salmon-teriyaki?w=400",
+    "createdBy": "user123"
+  },
+  {
+    "name": "Apple Pie",
+    "description": "Classic American apple pie with flaky crust.",
+    "tempsPreparation": 30,
+    "tempsCuisson": 50,
+    "categorieId": "Desserts",
+    "ingredients": [
+      "6 apples, peeled and sliced",
+      "1 cup sugar",
+      "2 tbsp flour",
+      "1 tsp cinnamon",
+      "Pie crust (top and bottom)",
+      "Butter"
+    ],
+    "etapes": [
+      "Preheat oven to 425°F.",
+      "Mix apples with sugar, flour, cinnamon.",
+      "Place in bottom crust.",
+      "Dot with butter, top with crust.",
+      "Bake for 45-50 minutes."
+    ],
+    "image": "https://images.unsplash.com/apple-pie?w=400",
+    "createdBy": "user456"
+  },
+  {
+    "name": "Lentil Soup",
+    "description": "Warm and comforting lentil soup with vegetables.",
+    "tempsPreparation": 15,
+    "tempsCuisson": 35,
+    "categorieId": "Soups",
+    "ingredients": [
+      "1 cup lentils",
+      "1 onion, chopped",
+      "2 carrots, chopped",
+      "2 celery stalks",
+      "4 cups broth",
+      "2 tomatoes, chopped",
+      "Garlic",
+      "Spices"
+    ],
+    "etapes": [
+      "Sauté vegetables and garlic.",
+      "Add lentils, tomatoes, broth.",
+      "Simmer for 30 minutes.",
+      "Season with spices.",
+      "Blend if desired."
+    ],
+    "image": "https://images.unsplash.com/lentil-soup?w=400",
+    "createdBy": "user789"
+  },
+  {
+    "name": "Cobb Salad",
+    "description": "Protein-packed salad with chicken, bacon, and eggs.",
+    "tempsPreparation": 20,
+    "tempsCuisson": 0,
+    "categorieId": "Salads",
+    "ingredients": [
+      "Mixed greens",
+      "Grilled chicken",
+      "Bacon, cooked",
+      "Hard-boiled eggs",
+      "Avocado",
+      "Tomatoes",
+      "Blue cheese",
+      "Vinaigrette"
+    ],
+    "etapes": [
+      "Arrange ingredients in rows on greens.",
+      "Drizzle with dressing.",
+      "Serve immediately."
+    ],
+    "image": "https://images.unsplash.com/cobb-salad?w=400",
+    "createdBy": "user123"
+  },
+  {
+    "name": "Beef Stir-Fry",
+    "description": "Tender beef stir-fried with colorful vegetables.",
+    "tempsPreparation": 15,
+    "tempsCuisson": 10,
+    "categorieId": "Main Courses",
+    "ingredients": [
+      "500g beef strips",
+      "Broccoli florets",
+      "Bell peppers",
+      "Carrots",
+      "Soy sauce",
+      "Garlic",
+      "Ginger",
+      "Sesame oil"
+    ],
+    "etapes": [
+      "Marinate beef in soy sauce.",
+      "Stir-fry beef until browned.",
+      "Add vegetables and cook.",
+      "Add garlic and ginger.",
+      "Serve over rice."
+    ],
+    "image": "https://images.unsplash.com/beef-stir-fry?w=400",
+    "createdBy": "user456"
+  },
+  {
+    "name": "Cheesecake",
+    "description": "Rich and creamy cheesecake with graham cracker crust.",
+    "tempsPreparation": 20,
+    "tempsCuisson": 60,
+    "categorieId": "Desserts",
+    "ingredients": [
+      "2 cups graham cracker crumbs",
+      "1/2 cup butter, melted",
+      "24 oz cream cheese",
+      "1 cup sugar",
+      "3 eggs",
+      "1 tsp vanilla",
+      "Sour cream topping"
+    ],
+    "etapes": [
+      "Mix crumbs and butter for crust.",
+      "Press into pan and bake.",
+      "Beat cream cheese and sugar.",
+      "Add eggs and vanilla.",
+      "Pour over crust and bake.",
+      "Top with sour cream."
+    ],
+    "image": "https://images.unsplash.com/cheesecake?w=400",
+    "createdBy": "user789"
+  },
+  {
+    "name": "Potato Soup",
+    "description": "Creamy potato soup loaded with bacon and cheese.",
+    "tempsPreparation": 15,
+    "tempsCuisson": 30,
+    "categorieId": "Soups",
+    "ingredients": [
+      "6 potatoes, peeled and diced",
+      "1 onion, chopped",
+      "4 cups broth",
+      "1 cup milk",
+      "Bacon, cooked",
+      "Cheddar cheese",
+      "Chives"
+    ],
+    "etapes": [
+      "Cook potatoes and onion in broth.",
+      "Blend until smooth.",
+      "Add milk and cheese.",
+      "Top with bacon and chives."
+    ],
+    "image": "https://images.unsplash.com/potato-soup?w=400",
+    "createdBy": "user123"
+  },
+  {
+    "name": "Spinach Salad",
+    "description": "Fresh spinach salad with strawberries and goat cheese.",
+    "tempsPreparation": 10,
+    "tempsCuisson": 0,
+    "categorieId": "Salads",
+    "ingredients": [
+      "Baby spinach",
+      "Strawberries, sliced",
+      "Goat cheese",
+      "Almonds",
+      "Balsamic vinaigrette"
+    ],
+    "etapes": [
+      "Toss spinach with strawberries.",
+      "Add crumbled goat cheese.",
+      "Sprinkle almonds.",
+      "Dress with vinaigrette."
+    ],
+    "image": "https://images.unsplash.com/spinach-salad?w=400",
+    "createdBy": "user456"
+  },
+  {
+    "name": "Shrimp Scampi",
+    "description": "Garlic butter shrimp served over pasta.",
+    "tempsPreparation": 10,
+    "tempsCuisson": 10,
+    "categorieId": "Main Courses",
+    "ingredients": [
+      "1 lb shrimp, peeled",
+      "4 cloves garlic, minced",
+      "1/2 cup butter",
+      "1/4 cup white wine",
+      "Lemon juice",
+      "Parsley",
+      "Pasta"
+    ],
+    "etapes": [
+      "Cook pasta.",
+      "Sauté garlic in butter.",
+      "Add shrimp and cook until pink.",
+      "Deglaze with wine and lemon.",
+      "Toss with pasta and parsley."
+    ],
+    "image": "https://images.unsplash.com/shrimp-scampi?w=400",
+    "createdBy": "user789"
+  },
+  {
+    "name": "Banana Bread",
+    "description": "Moist banana bread perfect for breakfast or snack.",
+    "tempsPreparation": 15,
+    "tempsCuisson": 60,
+    "categorieId": "Desserts",
+    "ingredients": [
+      "3 ripe bananas, mashed",
+      "1/3 cup melted butter",
+      "1 tsp baking soda",
+      "Pinch of salt",
+      "3/4 cup sugar",
+      "1 egg, beaten",
+      "1 tsp vanilla",
+      "1 1/2 cups flour"
+    ],
+    "etapes": [
+      "Preheat oven to 350°F.",
+      "Mix bananas and butter.",
+      "Add sugar, egg, vanilla.",
+      "Mix dry ingredients separately.",
+      "Combine wet and dry.",
+      "Bake in loaf pan for 50-60 minutes."
+    ],
+    "image": "https://images.unsplash.com/banana-bread?w=400",
+    "createdBy": "user123"
+  },
+  {
+    "name": "Clam Chowder",
+    "description": "Thick and creamy New England clam chowder.",
+    "tempsPreparation": 20,
+    "tempsCuisson": 30,
+    "categorieId": "Soups",
+    "ingredients": [
+      "2 cans clams",
+      "4 potatoes, diced",
+      "1 onion, chopped",
+      "2 cups milk",
+      "1 cup cream",
+      "Butter",
+      "Flour",
+      "Thyme"
+    ],
+    "etapes": [
+      "Sauté onion in butter.",
+      "Add flour to make roux.",
+      "Add broth from clams and potatoes.",
+      "Cook until potatoes are tender.",
+      "Add clams, milk, cream.",
+      "Season and serve."
+    ],
+    "image": "https://images.unsplash.com/clam-chowder?w=400",
+    "createdBy": "user456"
+  },
+  {
+    "name": "Waldorf Salad",
+    "description": "Classic salad with apples, walnuts, and celery.",
+    "tempsPreparation": 15,
+    "tempsCuisson": 0,
+    "categorieId": "Salads",
+    "ingredients": [
+      "4 apples, diced",
+      "1 cup celery, chopped",
+      "1 cup walnuts",
+      "1/2 cup mayonnaise",
+      "1 tbsp lemon juice",
+      "Lettuce leaves"
+    ],
+    "etapes": [
+      "Mix apples, celery, walnuts.",
+      "Combine mayo and lemon juice.",
+      "Toss with dressing.",
+      "Serve on lettuce."
+    ],
+    "image": "https://images.unsplash.com/waldorf-salad?w=400",
+    "createdBy": "user789"
+  },
+  {
+    "name": "Chicken Parmesan",
+    "description": "Breaded chicken cutlets topped with marinara and cheese.",
+    "tempsPreparation": 20,
+    "tempsCuisson": 25,
+    "categorieId": "Main Courses",
+    "ingredients": [
+      "4 chicken breasts",
+      "1 cup breadcrumbs",
+      "1/2 cup Parmesan",
+      "2 eggs",
+      "Marinara sauce",
+      "Mozzarella cheese",
+      "Basil"
+    ],
+    "etapes": [
+      "Pound chicken thin.",
+      "Bread chicken with egg and crumbs.",
+      "Fry or bake until cooked.",
+      "Top with sauce and cheese.",
+      "Bake until cheese melts.",
+      "Garnish with basil."
+    ],
+    "image": "https://images.unsplash.com/chicken-parmesan?w=400",
+    "createdBy": "user123"
+  },
+  {
+    "name": "Tiramisu",
+    "description": "Italian dessert with coffee-soaked ladyfingers and mascarpone.",
+    "tempsPreparation": 30,
+    "tempsCuisson": 0,
+    "categorieId": "Desserts",
+    "ingredients": [
+      "6 egg yolks",
+      "3/4 cup sugar",
+      "1 cup mascarpone",
+      "1 1/2 cups heavy cream",
+      "2 cups coffee",
+      "Ladyfingers",
+      "Cocoa powder"
+    ],
+    "etapes": [
+      "Beat egg yolks and sugar.",
+      "Fold in mascarpone.",
+      "Whip cream and fold in.",
+      "Dip ladyfingers in coffee.",
+      "Layer in dish.",
+      "Dust with cocoa."
+    ],
+    "image": "https://images.unsplash.com/tiramisu?w=400",
+    "createdBy": "user456"
+  },
+  {
+    "name": "French Onion Soup",
+    "description": "Rich soup topped with toasted bread and melted cheese.",
+    "tempsPreparation": 15,
+    "tempsCuisson": 60,
+    "categorieId": "Soups",
+    "ingredients": [
+      "4 onions, thinly sliced",
+      "4 cups beef broth",
+      "2 tbsp butter",
+      "1 tbsp flour",
+      "French bread",
+      "Gruyere cheese",
+      "Thyme"
+    ],
+    "etapes": [
+      "Caramelize onions in butter.",
+      "Add flour and broth.",
+      "Simmer for 45 minutes.",
+      "Toast bread with cheese.",
+      "Place on soup and broil."
+    ],
+    "image": "https://images.unsplash.com/french-onion-soup?w=400",
+    "createdBy": "user789"
+  },
+  {
+    "name": "Nicoise Salad",
+    "description": "French salad with tuna, eggs, and olives.",
+    "tempsPreparation": 20,
+    "tempsCuisson": 10,
+    "categorieId": "Salads",
+    "ingredients": [
+      "Mixed greens",
+      "Canned tuna",
+      "Hard-boiled eggs",
+      "Potatoes, boiled",
+      "Green beans",
+      "Olives",
+      "Anchovies",
+      "Vinaigrette"
+    ],
+    "etapes": [
+      "Arrange all ingredients on plate.",
+      "Drizzle with vinaigrette.",
+      "Serve chilled."
+    ],
+    "image": "https://images.unsplash.com/nicoise-salad?w=400",
+    "createdBy": "user123"
+  },
+  {
+    "name": "Lamb Kebabs",
+    "description": "Grilled lamb skewers with vegetables and spices.",
+    "tempsPreparation": 20,
+    "tempsCuisson": 15,
+    "categorieId": "Main Courses",
+    "ingredients": [
+      "1 lb lamb, cubed",
+      "Bell peppers",
+      "Onions",
+      "Zucchini",
+      "Olive oil",
+      "Garlic",
+      "Cumin",
+      "Paprika"
+    ],
+    "etapes": [
+      "Marinate lamb in oil and spices.",
+      "Thread onto skewers with veggies.",
+      "Grill until cooked.",
+      "Serve with rice or pita."
+    ],
+    "image": "https://images.unsplash.com/lamb-kebabs?w=400",
+    "createdBy": "user456"
+  },
+  {
+    "name": "Panna Cotta",
+    "description": "Silky Italian custard dessert with berry sauce.",
+    "tempsPreparation": 10,
+    "tempsCuisson": 5,
+    "categorieId": "Desserts",
+    "ingredients": [
+      "2 cups heavy cream",
+      "1/2 cup sugar",
+      "1 tsp vanilla",
+      "1 packet gelatin",
+      "Mixed berries",
+      "Sugar for sauce"
+    ],
+    "etapes": [
+      "Heat cream and sugar.",
+      "Dissolve gelatin in hot cream.",
+      "Add vanilla and pour into molds.",
+      "Chill until set.",
+      "Top with berry sauce."
+    ],
+    "image": "https://images.unsplash.com/panna-cotta?w=400",
+    "createdBy": "user789"
+  },
+  {
+    "name": "Gazpacho",
+    "description": "Cold Spanish soup made with fresh tomatoes.",
+    "tempsPreparation": 15,
+    "tempsCuisson": 0,
+    "categorieId": "Soups",
+    "ingredients": [
+      "6 tomatoes",
+      "1 cucumber",
+      "1 bell pepper",
+      "1 onion",
+      "2 cloves garlic",
+      "Olive oil",
+      "Vinegar",
+      "Bread"
+    ],
+    "etapes": [
+      "Blend all ingredients.",
+      "Chill for at least 2 hours.",
+      "Serve cold with bread."
+    ],
+    "image": "https://images.unsplash.com/gazpacho?w=400",
+    "createdBy": "user123"
+  },
+  {
+    "name": "Coleslaw",
+    "description": "Creamy cabbage salad perfect for barbecues.",
+    "tempsPreparation": 15,
+    "tempsCuisson": 0,
+    "categorieId": "Salads",
+    "ingredients": [
+      "1/2 head cabbage, shredded",
+      "2 carrots, grated",
+      "1/2 cup mayonnaise",
+      "2 tbsp vinegar",
+      "1 tbsp sugar",
+      "Salt and pepper"
+    ],
+    "etapes": [
+      "Mix cabbage and carrots.",
+      "Whisk dressing ingredients.",
+      "Toss with vegetables.",
+      "Chill before serving."
+    ],
+    "image": "https://images.unsplash.com/coleslaw?w=400",
+    "createdBy": "user456"
+  },
+  {
+    "name": "Pork Tenderloin",
+    "description": "Juicy roasted pork tenderloin with herbs.",
+    "tempsPreparation": 10,
+    "tempsCuisson": 25,
+    "categorieId": "Main Courses",
+    "ingredients": [
+      "1 lb pork tenderloin",
+      "2 tbsp olive oil",
+      "Garlic",
+      "Rosemary",
+      "Thyme",
+      "Salt and pepper"
+    ],
+    "etapes": [
+      "Season pork with herbs and oil.",
+      "Sear in hot pan.",
+      "Roast in oven until done.",
+      "Rest and slice."
+    ],
+    "image": "https://images.unsplash.com/pork-tenderloin?w=400",
+    "createdBy": "user789"
+  },
+  {
+    "name": "Creme Brulee",
+    "description": "Elegant French custard with caramelized sugar top.",
+    "tempsPreparation": 15,
+    "tempsCuisson": 40,
+    "categorieId": "Desserts",
+    "ingredients": [
+      "2 cups heavy cream",
+      "5 egg yolks",
+      "1/2 cup sugar",
+      "1 tsp vanilla",
+      "Sugar for topping"
+    ],
+    "etapes": [
+      "Heat cream.",
+      "Whisk yolks and sugar.",
+      "Temper with hot cream.",
+      "Bake in water bath.",
+      "Chill, then caramelize sugar."
+    ],
+    "image": "https://images.unsplash.com/creme-brulee?w=400",
+    "createdBy": "user123"
+  },
+  {
+    "name": "Miso Soup",
+    "description": "Traditional Japanese soup with tofu and seaweed.",
+    "tempsPreparation": 5,
+    "tempsCuisson": 10,
+    "categorieId": "Soups",
+    "ingredients": [
+      "4 cups dashi",
+      "3 tbsp miso paste",
+      "Tofu, cubed",
+      "Wakame seaweed",
+      "Green onions"
+    ],
+    "etapes": [
+      "Heat dashi.",
+      "Dissolve miso in some dashi.",
+      "Add to pot with tofu and seaweed.",
+      "Simmer briefly.",
+      "Garnish with onions."
+    ],
+    "image": "https://images.unsplash.com/miso-soup?w=400",
+    "createdBy": "user456"
+  },
+  {
+    "name": "Fattoush",
+    "description": "Lebanese bread salad with vegetables and sumac.",
+    "tempsPreparation": 15,
+    "tempsCuisson": 5,
+    "categorieId": "Salads",
+    "ingredients": [
+      "Pita bread, toasted",
+      "Tomatoes, chopped",
+      "Cucumbers, chopped",
+      "Radishes, sliced",
+      "Parsley",
+      "Mint",
+      "Sumac",
+      "Olive oil",
+      "Lemon juice"
+    ],
+    "etapes": [
+      "Toast and break pita.",
+      "Mix vegetables and herbs.",
+      "Add bread and dressing.",
+      "Sprinkle sumac."
+    ],
+    "image": "https://images.unsplash.com/fattoush?w=400",
+    "createdBy": "user789"
+  },
+  {
+    "name": "Beef Wellington",
+    "description": "Elegant beef tenderloin wrapped in pastry.",
+    "tempsPreparation": 30,
+    "tempsCuisson": 40,
+    "categorieId": "Main Courses",
+    "ingredients": [
+      "1 lb beef tenderloin",
+      "Puff pastry",
+      "Mushrooms, chopped",
+      "Shallots",
+      "Dijon mustard",
+      "Prosciutto",
+      "Egg wash"
+    ],
+    "etapes": [
+      "Sear beef and coat with mustard.",
+      "Sauté mushrooms and shallots.",
+      "Wrap beef in prosciutto and duxelles.",
+      "Encase in pastry.",
+      "Bake until golden."
+    ],
+    "image": "https://images.unsplash.com/beef-wellington?w=400",
+    "createdBy": "user123"
+  },
+  {
+    "name": "Profiteroles",
+    "description": "Cream puffs filled with ice cream and chocolate sauce.",
+    "tempsPreparation": 25,
+    "tempsCuisson": 25,
+    "categorieId": "Desserts",
+    "ingredients": [
+      "1 cup water",
+      "1/2 cup butter",
+      "1 cup flour",
+      "4 eggs",
+      "Vanilla ice cream",
+      "Chocolate sauce"
+    ],
+    "etapes": [
+      "Boil water and butter.",
+      "Add flour and cook.",
+      "Add eggs one by one.",
+      "Pipe and bake puffs.",
+      "Fill with ice cream.",
+      "Drizzle chocolate."
+    ],
+    "image": "https://images.unsplash.com/profiteroles?w=400",
+    "createdBy": "user456"
+  },
+  {
+    "name": "Bouillabaisse",
+    "description": "French fish stew with saffron and seafood.",
+    "tempsPreparation": 30,
+    "tempsCuisson": 30,
+    "categorieId": "Soups",
+    "ingredients": [
+      "Mixed seafood",
+      "Fennel",
+      "Onion",
+      "Garlic",
+      "Tomatoes",
+      "White wine",
+      "Saffron",
+      "Fish stock"
+    ],
+    "etapes": [
+      "Sauté vegetables.",
+      "Add wine and stock.",
+      "Add seafood and cook.",
+      "Season with saffron.",
+      "Serve with bread."
+    ],
+    "image": "https://images.unsplash.com/bouillabaisse?w=400",
+    "createdBy": "user789"
+  },
+  {
+    "name": "Tabouli",
+    "description": "Middle Eastern parsley salad with bulgur and tomatoes.",
+    "tempsPreparation": 20,
+    "tempsCuisson": 0,
+    "categorieId": "Salads",
+    "ingredients": [
+      "1/2 cup bulgur",
+      "2 bunches parsley",
+      "4 tomatoes",
+      "1 cucumber",
+      "1 onion",
+      "Lemon juice",
+      "Olive oil",
+      "Mint"
+    ],
+    "etapes": [
+      "Soak bulgur.",
+      "Finely chop vegetables and herbs.",
+      "Mix with bulgur.",
+      "Dress with lemon and oil.",
+      "Chill before serving."
+    ],
+    "image": "https://images.unsplash.com/tabbouli?w=400",
+    "createdBy": "user123"
+  },
+  {
+    "name": "Duck Confit",
+    "description": "Slow-cooked duck legs in their own fat.",
+    "tempsPreparation": 10,
+    "tempsCuisson": 120,
+    "categorieId": "Main Courses",
+    "ingredients": [
+      "4 duck legs",
+      "Duck fat",
+      "Garlic",
+      "Thyme",
+      "Bay leaves",
+      "Salt"
+    ],
+    "etapes": [
+      "Salt duck legs overnight.",
+      "Cook in duck fat at low temperature.",
+      "Cool and store in fat.",
+      "Reheat and crisp skin."
+    ],
+    "image": "https://images.unsplash.com/duck-confit?w=400",
+    "createdBy": "user456"
+  },
+  {
+    "name": "Cannoli",
+    "description": "Italian fried pastry tubes filled with sweet ricotta.",
+    "tempsPreparation": 30,
+    "tempsCuisson": 10,
+    "categorieId": "Desserts",
+    "ingredients": [
+      "2 cups flour",
+      "2 tbsp sugar",
+      "1 egg",
+      "Marsala wine",
+      "Ricotta cheese",
+      "Sugar",
+      "Chocolate chips",
+      "Oil for frying"
+    ],
+    "etapes": [
+      "Make dough and rest.",
+      "Roll and fry shells.",
+      "Mix ricotta filling.",
+      "Fill cooled shells.",
+      "Dust with sugar."
+    ],
+    "image": "https://images.unsplash.com/cannoli?w=400",
+    "createdBy": "user789"
+  },
+  {
+    "name": "Pho",
+    "description": "Vietnamese noodle soup with beef and herbs.",
+    "tempsPreparation": 30,
+    "tempsCuisson": 60,
+    "categorieId": "Soups",
+    "ingredients": [
+      "Beef bones",
+      "Rice noodles",
+      "Thinly sliced beef",
+      "Onion",
+      "Ginger",
+      "Star anise",
+      "Fish sauce",
+      "Fresh herbs"
+    ],
+    "etapes": [
+      "Simmer bones for broth.",
+      "Cook noodles.",
+      "Assemble bowls with noodles, beef.",
+      "Pour hot broth over.",
+      "Garnish with herbs."
+    ],
+    "image": "https://images.unsplash.com/pho?w=400",
+    "createdBy": "user123"
+  },
+  {
+    "name": "Israeli Salad",
+    "description": "Fresh chopped vegetable salad with lemon dressing.",
+    "tempsPreparation": 15,
+    "tempsCuisson": 0,
+    "categorieId": "Salads",
+    "ingredients": [
+      "4 tomatoes, diced",
+      "2 cucumbers, diced",
+      "1 red onion, diced",
+      "Parsley",
+      "Lemon juice",
+      "Olive oil",
+      "Salt"
+    ],
+    "etapes": [
+      "Finely chop all vegetables.",
+      "Mix together.",
+      "Dress with lemon and oil.",
+      "Season with salt."
+    ],
+    "image": "https://images.unsplash.com/israeli-salad?w=400",
+    "createdBy": "user456"
+  },
+  {
+    "name": "Osso Buco",
+    "description": "Italian veal shanks braised with vegetables and wine.",
+    "tempsPreparation": 20,
+    "tempsCuisson": 120,
+    "categorieId": "Main Courses",
+    "ingredients": [
+      "4 veal shanks",
+      "Flour",
+      "Onion",
+      "Carrots",
+      "Celery",
+      "White wine",
+      "Beef broth",
+      "Tomatoes",
+      "Gremolata"
+    ],
+    "etapes": [
+      "Dredge shanks in flour.",
+      "Brown in pan.",
+      "Sauté vegetables.",
+      "Add wine and broth.",
+      "Braise until tender.",
+      "Top with gremolata."
+    ],
+    "image": "https://images.unsplash.com/osso-buco?w=400",
+    "createdBy": "user789"
+  },
+  {
+    "name": "Baklava",
+    "description": "Sweet pastry with layers of filo and nuts in honey syrup.",
+    "tempsPreparation": 45,
+    "tempsCuisson": 30,
+    "categorieId": "Desserts",
+    "ingredients": [
+      "1 lb filo pastry",
+      "2 cups nuts, chopped",
+      "1 cup butter, melted",
+      "1 cup sugar",
+      "1 cup honey",
+      "1 cup water",
+      "Lemon juice"
+    ],
+    "etapes": [
+      "Layer filo with nuts and butter.",
+      "Cut into diamonds.",
+      "Bake until golden.",
+      "Pour hot syrup over.",
+      "Cool before serving."
+    ],
+    "image": "https://images.unsplash.com/baklava?w=400",
+    "createdBy": "user123"
+  },
+  {
+    "name": "Ramen",
+    "description": "Japanese noodle soup with rich broth and toppings.",
+    "tempsPreparation": 20,
+    "tempsCuisson": 30,
+    "categorieId": "Soups",
+    "ingredients": [
+      "Ramen noodles",
+      "Pork broth",
+      "Chashu pork",
+      "Soft-boiled eggs",
+      "Green onions",
+      "Nori",
+      "Bamboo shoots"
+    ],
+    "etapes": [
+      "Cook noodles.",
+      "Heat broth.",
+      "Assemble bowl with noodles.",
+      "Add toppings.",
+      "Pour broth over."
+    ],
+    "image": "https://images.unsplash.com/ramen?w=400",
+    "createdBy": "user456"
+  },
+  {
+    "name": "Kale Salad",
+    "description": "Nutritious kale salad with avocado and lemon dressing.",
+    "tempsPreparation": 15,
+    "tempsCuisson": 0,
+    "categorieId": "Salads",
+    "ingredients": [
+      "1 bunch kale, chopped",
+      "1 avocado, diced",
+      "Cherry tomatoes",
+      "Red onion",
+      "Feta cheese",
+      "Lemon juice",
+      "Olive oil",
+      "Salt"
+    ],
+    "etapes": [
+      "Massage kale with oil.",
+      "Add remaining ingredients.",
+      "Dress with lemon and oil.",
+      "Toss well."
+    ],
+    "image": "https://images.unsplash.com/kale-salad?w=400",
+    "createdBy": "user789"
+  },
+  {
+    "name": "Coq au Vin",
+    "description": "French chicken braised in red wine with mushrooms and onions.",
+    "tempsPreparation": 20,
+    "tempsCuisson": 90,
+    "categorieId": "Main Courses",
+    "ingredients": [
+      "1 whole chicken, cut up",
+      "2 cups red wine",
+      "1 onion, chopped",
+      "2 carrots, chopped",
+      "Mushrooms",
+      "Garlic",
+      "Thyme",
+      "Bay leaves",
+      "Bacon"
+    ],
+    "etapes": [
+      "Marinate chicken in wine.",
+      "Brown chicken and bacon.",
+      "Sauté vegetables.",
+      "Add wine and herbs.",
+      "Braise until tender.",
+      "Serve with crusty bread."
+    ],
+    "image": "https://images.unsplash.com/coq-au-vin?w=400",
+    "createdBy": "user123"
+  }
+]
